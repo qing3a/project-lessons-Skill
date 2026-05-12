@@ -1,0 +1,21 @@
+{
+  "name": "project-lessons",
+  "version": "2.1.0",
+  "description": "让编码 Agent 从每次任务/Bug 修复中自动吸收教训，持续进化，避免重复犯错。自适应存储后端（知识图谱 / 文件），支持记录、提取、压缩、搜索、硬化、回滚、Fork 全流程。",
+  "author": {
+    "name": "project-lessons contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "lessons-learned",
+    "experience",
+    "learning",
+    "memory",
+    "knowledge",
+    "best-practices",
+    "coding-standards"
+  ],
+  "skills": ["SKILL.md"],
+  "configAssets": true,
+  "minClaudeCodeVersion": "1.0.0"
+}
